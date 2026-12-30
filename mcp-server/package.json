@@ -1,0 +1,15 @@
+{
+  "name": "create-ai-mcp-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Independent MCP server exposing the six Create AI generators as tools, backed by the existing REST backend.",
+  "scripts": {
+    "start": "node server.js",
+    "inspect": "npx @modelcontextprotocol/inspector node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.0"
+  }
+}

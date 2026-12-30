@@ -1,0 +1,9 @@
+export const PLATFORMS = ['instagram', 'facebook', 'linkedin', 'x'];
+export const LANGUAGES = ['en', 'hi', 'hinglish'];
+export const CALL_TO_ACTIONS = ['none', 'learn-more', 'sign-up', 'shop-now', 'contact-us'];
+export const POST_TONES = ['professional', 'friendly', 'funny', 'creative', 'informative'];
+export const CAPTION_TONES = [...new Set([...POST_TONES, 'funny', 'friendly', 'emotional', 'motivational', 'creative', 'casual'])];
+export const CAPTION_STYLES = ['creative', 'poetic', 'casual', 'minimal', 'professional'];
+export const IDEAS_FORMATS = ['reels', 'carousel', 'single-post', 'story', 'shorts', 'video', 'static', 'stories', 'live'];
+export const IDEAS_STYLES = [...CAPTION_STYLES, 'trending', 'funny', 'emotional', 'viral'];
+export const REWRITER_STYLES = ['engaging', 'professional', 'casual', 'poetic', 'minimal', 'concise', 'persuasive', 'storytelling', 'formal', 'simple'];

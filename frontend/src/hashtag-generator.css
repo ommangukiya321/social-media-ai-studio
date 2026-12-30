@@ -1,0 +1,51 @@
+.hg-results { scroll-margin-top: 92px; }
+.hg-count-badge {
+  background: #EAF1FF; border: 1.5px solid #C9DFFF; color: #075BFA;
+  font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 12.5px;
+  padding: 6px 16px; border-radius: 999px; white-space: nowrap;
+}
+.hg-chip-grid {
+  display: grid; gap: 12px; list-style: none; margin: 0; padding: 0;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+@media (min-width: 640px) { .hg-chip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .hg-chip-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+.hg-chip {
+  display: flex; align-items: center; gap: 2px;
+  border: 1.5px solid #D8E4FF; border-radius: 15px; background: #FBFDFF;
+  padding: 6px 8px 6px 6px;
+  transition: all .25s ease;
+  animation: pg-pop .35s ease both;
+}
+.hg-chip:hover { border-color: #4D8FFF; transform: translateY(-1.5px); box-shadow: 0 12px 24px -14px rgba(7, 91, 250, 0.5); }
+.hg-chip.is-selected { border-color: #2684FF; background: #EFF6FF; box-shadow: 0 0 0 3px rgba(38, 132, 255, 0.12); }
+.hg-chip-main {
+  display: flex; align-items: center; gap: 7px; flex: 1; min-width: 0;
+  background: none; border: none; padding: 5px 4px; cursor: pointer; text-align: left;
+}
+.hg-chip-hash { color: #075BFA; flex-shrink: 0; }
+.hg-chip-text {
+  font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 14.5px; color: #07194F;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.hg-chip:not(.is-selected) .hg-chip-text { color: #93A7D9; }
+.hg-chip-check { color: #075BFA; flex-shrink: 0; }
+.hg-chip-copy {
+  display: grid; place-items: center; flex-shrink: 0;
+  width: 36px; height: 36px; border-radius: 11px;
+  background: none; border: none; color: #5B6B8C; cursor: pointer;
+  transition: all .2s ease;
+}
+.hg-chip-copy:hover { background: #EAF1FF; color: #075BFA; }
+.hg-chip-copy.is-copied { color: #15803D; }
+
+.hg-skeleton-chip { height: 48px; border-radius: 15px; }
+
+.hg-actions { border-top: 1px solid #E3ECFF; }
+.hg-action-btn { flex: 1 1 165px; }
+.hg-action-btn.is-copied { background: #DCFCE7; border-color: #86EFAC; color: #15803D; }
+.hg-action-btn.is-saved { background: #EAF1FF; border-color: #2684FF; color: #075BFA; }
+
+.hg-bottom-wave { margin-top: 30px; }
+.hg-bottom-wave svg { display: block; width: 100%; height: 72px; }

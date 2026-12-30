@@ -1,0 +1,60 @@
+.pi-results-grid { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1024px) { .pi-results-grid { grid-template-columns: 212px minmax(0, 1fr); } }
+
+.pi-thumb {
+  position: relative; width: 100%; max-width: 212px; min-height: 190px;
+  border-radius: 20px; overflow: hidden; border: 1.5px solid #DCE8FF;
+  background: linear-gradient(160deg, #0A36B4, #04123F);
+  box-shadow: 0 22px 40px -20px rgba(6, 27, 104, 0.45);
+}
+@media (min-width: 1024px) { .pi-thumb { height: 100%; min-height: 240px; } }
+.pi-thumb-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pi-thumb-caption {
+  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%) rotate(-2deg);
+  background: linear-gradient(150deg, #0A36B4, #04185C);
+  border: 1.5px solid rgba(125, 178, 255, 0.6); border-radius: 14px;
+  color: #fff; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 13px; line-height: 1.35;
+  text-align: center; padding: 9px 16px; white-space: nowrap;
+  box-shadow: 0 16px 30px -14px rgba(4, 18, 63, 0.8);
+}
+
+.pi-idea-row {
+  background: #FBFDFF; border: 1.5px solid #E1EAFB; border-radius: 15px;
+  padding: 10px 14px;
+  transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+  animation: pg-pop .3s ease backwards;
+}
+.pi-idea-row:hover { border-color: #8FB6FF; transform: translateY(-2px); box-shadow: 0 14px 26px -16px rgba(7, 91, 250, 0.45); }
+.pi-idea-row.is-open {
+  border-color: #075BFA; background: #fff;
+  box-shadow: 0 0 0 3px rgba(38, 132, 255, 0.14), 0 14px 28px -16px rgba(7, 91, 250, 0.5);
+}
+.pi-idea-main { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.pi-idea-title {
+  flex: 1; min-width: 180px; font-family: 'Poppins', sans-serif; font-weight: 600;
+  font-size: 14.5px; line-height: 1.45; color: #24365E;
+}
+.pi-idea-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-left: auto; }
+.pi-idea-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 14px; border-radius: 999px;
+  background: #fff; border: 1.5px solid #C9DFFF; color: #075BFA;
+  font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 12.5px;
+  box-shadow: 0 8px 18px -10px rgba(6, 27, 104, 0.3);
+  transition: all .22s ease; white-space: nowrap;
+}
+.pi-idea-btn:hover { border-color: #2684FF; transform: translateY(-1px); background: #EFF5FF; }
+.pi-idea-btn.is-active { background: #075BFA; border-color: #075BFA; color: #fff; }
+
+.pi-idea-detail {
+  margin-top: 12px; padding: 14px 16px;
+  background: #F2F6FF; border: 1.5px dashed #8FB6FF; border-radius: 14px;
+  font-size: 13.5px; line-height: 1.6; color: #33456E;
+  animation: pg-pop .25s ease both;
+}
+.pi-idea-detail strong { color: #07194F; }
+.pi-idea-detail-hint { color: #5B6B8C; font-size: 13px; }
+.pi-idea-extra { margin-top: 10px; white-space: pre-line; word-break: break-word; }
+.pi-idea-tags { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+
+.pi-idea-row .cg-action-btn.is-copied { background: #DCFCE7; border-color: #86EFAC; color: #15803D; }
